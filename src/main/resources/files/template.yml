@@ -1,0 +1,10 @@
+service:
+  name: ${app.name}
+  url: http://${app.host}:${app.port}
+  debug: ${app.flags.debug}
+  regions: ${app.flags.regions}
+database:
+  url: ${db.url}
+  pool:
+    max: ${db.pool.max}
+notes: "Connect to ${app.name} at ${app.host}:${app.port}"

@@ -1,0 +1,11 @@
+app:
+  name: orders
+  host: orders.internal
+  port: 8080
+  flags:
+    debug: true
+    regions: [us-east-1, us-west-2]
+db:
+  url: jdbc:postgresql://pg.internal:5432/orders
+  pool:
+    max: 16
